@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="./bootstrap.css">
+
+<body>
+    <section class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 rounded-5 col-lg-5 col-8">
+        <h3 class="text-decoration-underline text-center ">1. Area of a triangle</h3>
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3" placeholder="base"
+            id="triangleinput">
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3" placeholder="height"
+            id="triangleinput">
+        <button class="btn btn-dark w-100 my-2" onclick="calculateTriangleArea()">calculate Area</button>
+        <p id="triangleDisplay">The answer will dispaly here ....</p>
+    </section>
+
+    <!-- sdfghj -->
+
+    <section class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 rounded-5 col-lg-5 col-8">
+        <h3 class="text-decoration-underline text-center ">2. Area of a square</h3>
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3"
+            placeholder=" Area of a Square " id="squareinput">
+        <button class="btn btn-dark w-100 my-2" onclick="calculateSquareArea()">calculate Area</button>
+        <p id="squareDisplay">The answer will dispaly here ....</p>
+    </section>
+
+
+    <!-- sdtyui -->
+
+    <section class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 rounded-5 col-lg-5 col-8">
+        <h3 class="text-decoration-underline text-center ">3. Area of a circle</h3>
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3"
+            placeholder="Radius of a circle" id="circleinput">
+        <button class="btn btn-dark w-100 my-2" onclick="calculateCircleArea()">calculate Area</button>
+        <p id="circleDisplay">The answer will dispaly here ....</p>
+    </section>
+
+    <!-- wdtarytILJNFL  -->
+    <section class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 rounded-5 col-lg-5 col-8">
+        <h3 class="text-decoration-underline text-center ">4.Area of a quadrilateral </h3>
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3"
+            placeholder="area of a quadrilateral" id="quadrilateralinput">
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3"
+            placeholder="area of a quadrilateral" id="quadrilateralinput">
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3"
+            placeholder="area of a quadrilateral" id="quadrilateralinput">
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3"
+            placeholder="area of a quadrilateral" id="quadrilateralinput">
+        <button class="btn btn-dark w-100 my-2" onclick="calculateQuadrilateralArea()">calculate Area</button>
+        <p id="quadrilateralDisplay">The answer will dispaly here ....</p>
+    </section>
+
+
+    <!-- tdyuegfief -->
+    <section class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 rounded-5 col-lg-5 col-8">
+        <h3 class="text-decoration-underline text-center ">5. Area of a rhomobus</h3>
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3" placeholder="b"
+            id="rhombusinput">
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3" placeholder="b"
+            id="rhombusinput">
+        <button class="btn btn-dark w-100 my-2" onclick="calculateRhombuseArea()">calculate Area</button>
+        <p id="rhombusDisplay">The answer will dispaly here ....</p>
+    </section>
+
+
+
+
+    <!-- fadghjcjl -->
+
+    <section class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 rounded-5 col-lg-5 col-8">
+        <h3 class="text-decoration-underline text-center ">6. Area of a trapezium</h3>
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3"
+            placeholder="area of a trapezium" id="trapeziuminput">
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3"
+            placeholder="area of a trapezium" id="trapeziuminput">
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3"
+            placeholder="area of a trapezium" id="trapeziuminput">
+        <button class="btn btn-dark w-100 my-2" onclick="calculateTrapeziumArea()">calculate Area</button>
+        <p id="trapeziumDisplay">The answer will dispaly here ....</p>
+    </section>
+
+
+    <!-- dygqvuhda;ibvhd -->
+    <section class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 rounded-5 col-lg-5 col-8">
+        <h3 class="text-decoration-underline text-center ">7. Area of a parellerogram</h3>
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3"
+            placeholder="area of a parellerogram" id="parellerograminput">
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3"
+            placeholder="area of a parellerogram" id="parellerograminput">
+        <button class="btn btn-dark w-100 my-2" onclick="calculateParellerogramArea()">calculate Area</button>
+        <p id="parellerogramDisplay">The answer will dispaly here ....</p>
+    </section>
+
+
+
+    <!-- dygqvuhda;ibvhd -->
+    <section class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 rounded-5 col-lg-5 col-8">
+        <h3 class="text-decoration-underline text-center ">7. Area of a MBI</h3>
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3" placeholder="area of a mbi"
+            id="mbiinput">
+        <!-- <input type="number" class="form-control shadow-none form-control-sm w-100 my-3" placeholder="area of a mbi"
+            id="mbiinput"> -->
+        <button class="btn btn-dark w-100 my-2" onclick="calculateMbiArea()">calculate Area</button>
+        <p id="mbiDisplay">The answer will dispaly here ....</p>
+    </section>
+
+
+
+</body>
+<script src="./script.js"></script>
+
+</html>
